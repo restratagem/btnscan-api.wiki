@@ -1,5 +1,3 @@
-# /tx/total
-
 Returns the total amount of transactions processed by the network to date.
 
 ## Endpoint
