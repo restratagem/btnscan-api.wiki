@@ -1,5 +1,3 @@
-# /wallet/total
-
 Returns the total amount of registered wallets/accounts in the network.
 
 ## Endpoint
