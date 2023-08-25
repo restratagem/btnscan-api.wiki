@@ -1,5 +1,3 @@
-# /wallet/top
-
 Returns the top 100 wallets in the network, sorted by balance.
 
 ## Endpoint
