@@ -5,7 +5,7 @@ Transaction related responses.
 ```
 /tx/list/:address
 ```
-Lists the last 150 transactions of an address. [Open ›](#/tx/list/:address)
+Lists the last 150 transactions of an address. [Open ›](/tx/list/:address)
 
 ```
 /tx/total
