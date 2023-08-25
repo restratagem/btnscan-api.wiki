@@ -66,7 +66,7 @@ https://btn.api.restratagem.com/supply/btn
 ```
 
 Example of Expected Response:
-```
+```json
 317141
 ```
 
