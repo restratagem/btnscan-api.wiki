@@ -16,25 +16,43 @@ https://btn.api.restratagem.com/
 
 ## Endpoints
 
+Use the links below or the sidebar to navigate to your desired endpoint.
+
 ```
 /price
 ```
-Returns the current market price of BTN. [Open ›](/restratagem/btnscan-api/endpoints/price/btn/)
+Returns the current market price of BTN. [Open ›](/restratagem/btnscan-api/wiki/Price)
 
 ```
 /supply
 ```
-Returns the current approximate supply of BTN. [Open ›](/restratagem/btnscan-api/endpoints/supply/btn/)
+Returns the current approximate supply of BTN. [Open ›](/restratagem/btnscan-api/wiki/Supply)
 
 ```
-/tx
+/tx/list:address
 ```
-Transaction related responses. [Open ›](/restratagem/btnscan-api/endpoints/tx/)
+Lists the last 150 transactions of an address. [Open ›](/restratagem/btnscan-api/wiki/Transactions,-List-Transactions)
 
 ```
-/wallet
+/tx/total
 ```
-Wallet related responses. [Open ›](/restratagem/btnscan-api/endpoints/wallet/)
+Returns the total amount of transactions processed by the network. [Open ›](/restratagem/btnscan-api/wiki/Transactions,-Total)
+
+```
+/wallet/active
+```
+Returns the number of active wallets. [Open ›](/restratagem/btnscan-api/wiki/Wallets,-Active)
+
+```
+/wallet/top
+```
+Returns the top 100 wallets by BTN balance. [Open ›](/restratagem/btnscan-api/wiki/Wallets,-Top)
+
+```
+/wallet/total
+```
+Returns the total amount of wallets created in the network. [Open ›](/restratagem/btnscan-api/wiki/Wallets,-Total)
+
 
 ## Usage Example
 
